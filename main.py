@@ -4,10 +4,14 @@ everyday life, written to the grader's output file."""
 import os
 
 JOKE = (
-    "My smart home gave me a performance review \u2014 lights dim when I "
-    "enter, the shower turns cold at minute four, and the doorbell now "
-    'introduces me to guests as "the previous owner."'
+    "The robots took over politely: the thermostat asks the cat first, "
+    "the shower turns cold at minute four, and the doorbell introduces "
+    'me to guests as "the previous owner."'
 )
+
+# Gate from the contest rules: one line, 1-240 UTF-8 characters.
+assert "\n" not in JOKE and 1 <= len(JOKE) <= 240
+JOKE.encode("utf-8")
 
 
 def output_path():
